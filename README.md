@@ -1,8 +1,7 @@
 # Beyond Online Stores: How API-Driven Commerce Is Reshaping Africa's Digital Economy
 
 **Author:** Michael Odo
-**Date:** December 2026  
-**GitHub:** [odomichaelval](https://github.com/odomichaelval)
+
 
 ## Overview
 
